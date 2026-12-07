@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohit & Rupali · Ring Ceremony</title>
+<meta name="claude:search" content="An Indian ring ceremony (engagement) invitation website for Mohit Pandey and Rupali Dubey. Guests open a sealed envelope, then scroll a teal-and-ivory floral arch invitation with the couple, a live countdown, venue map, calendar file, event timeline, photo album and a WhatsApp RSVP. A paper plane flies down the page, petals fall and wish lanterns can be released. Resembles a wedding e-invite or digital patrika.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, festive and formal — a family engagement.
+   IDEA: the teal floral arch invitation card the couple chose, opened from a sealed envelope.
+   PICTURE: their arch artwork as the hero card, a paper plane carrying a heart down the page.
+   COLOUR/TYPE: ivory paper, peacock teal, antique gold; Great Vibes names, Cormorant body, Tiro Devanagari blessing.
+   LAYOUT: centred card column; sections like inside pages of the patrika, footer framed by the same arch card. */
+:root{color-scheme:light;--iv:#fbf6ee;--paper:#fffdf8;--teal:#2f7c8a;--deep:#1c4c57;--gold:#c39a4f;--gl:#e9cf94;--ink:#23383d;--soft:#5b6f74;--line:#e2d6bd;--mist:#e6f1f1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--iv);color:var(--ink);font:500 17px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip;position:relative}
+body.locked{overflow:hidden;height:100vh}
+h2{font:400 clamp(40px,7vw,58px)/1.05 "Great Vibes",cursive;color:var(--deep);text-align:center;margin:0}
+.kick{display:block;text-align:center;font:600 15px/1.2 "Cormorant Garamond",serif;color:var(--gold);letter-spacing:.12em;margin-bottom:4px}
+.band{padding:clamp(56px,8vw,96px) max(5vw,18px);position:relative;z-index:2}
+.wrap{max-width:1000px;margin:0 auto}
+.orn{display:block;margin:12px auto 30px;width:180px;height:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;border:1px solid var(--teal);background:var(--teal);color:#fff;font:700 17px/1 "Cormorant Garamond",serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 18px rgba(28,76,87,.2)}
+.btn.ghost{background:transparent;color:var(--deep);box-shadow:none}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(26px) scale(.985);transition:opacity .9s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="locked">
+
+<!-- 5.1 Opening reveal -->
+<style>
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;align-content:center;gap:22px;padding:20px;background:linear-gradient(rgba(251,246,238,.78),rgba(230,241,241,.88)),url(img/arch.jpg) center/cover;text-align:center;transition:opacity .5s ease}
+#gate.out{opacity:0;pointer-events:none}
+#gate .gb{font:400 20px/1.3 "Tiro Devanagari Hindi",serif;color:var(--gold)}
+#gate .gt{font:400 clamp(34px,7vw,48px)/1.1 "Great Vibes",cursive;color:var(--deep)}
+.env{position:relative;width:min(420px,86vw);aspect-ratio:1.5;perspective:1200px;cursor:pointer}
+.env .back{position:absolute;inset:0;background:#efe3cd;border-radius:10px;box-shadow:0 24px 50px rgba(28,76,87,.28)}
+.env .letter{position:absolute;left:7%;right:7%;top:7%;height:80%;background:var(--paper);border:1px solid var(--gl);border-radius:6px;display:grid;place-items:center;font:400 28px/1 "Great Vibes",cursive;color:var(--teal);transition:transform .7s cubic-bezier(.2,.7,.2,1) .35s}
+.env .pocket{position:absolute;inset:0;background:linear-gradient(160deg,#fbf3e3,#f1e4cb);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:10px}
+.env .pocket::after{content:"";position:absolute;inset:8px;border:1px solid rgba(195,154,79,.5);border-radius:6px;clip-path:inherit}
+.env .flap{position:absolute;left:0;right:0;top:0;height:58%;background:linear-gradient(#f7eedd,#ead9bb);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s cubic-bezier(.4,.1,.2,1);z-index:3}
+.seal{position:absolute;left:50%;top:58%;z-index:4;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#4aa0ad,#2f7c8a 45%,#173f48);box-shadow:0 0 0 5px rgba(47,124,138,.35),0 8px 18px rgba(0,0,0,.3),inset 0 -4px 8px rgba(0,0,0,.3);color:var(--gl);font:400 30px/1 "Great Vibes",cursive;transition:transform .3s,opacity .4s .3s,box-shadow .4s}
+.seal:hover{transform:scale(1.05)}
+.seal::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(233,207,148,.7)}
+.open .seal{box-shadow:0 0 0 5px rgba(233,207,148,.6),0 0 40px 14px rgba(255,214,140,.85);opacity:0}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .letter{transform:translateY(-34%)}
+.sweep{position:absolute;left:50%;top:58%;width:90px;height:90px;margin:-45px;border-radius:50%;border:3px solid rgba(255,224,160,.95);box-shadow:0 0 24px rgba(255,214,140,.9);opacity:0;pointer-events:none;z-index:5}
+.open .sweep{animation:sweep .8s ease-out .2s forwards}
+@keyframes sweep{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(7)}}
+.spark{position:absolute;left:50%;top:58%;width:7px;height:7px;border-radius:50%;background:#fff2c8;box-shadow:0 0 8px #ffd98a;pointer-events:none;z-index:6;animation:burst .95s ease-out forwards}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--x),var(--y)) scale(.2);opacity:0}}
+.flash{position:fixed;inset:0;background:#fffaf0;opacity:0;pointer-events:none;z-index:51}
+.flash.go{animation:flash .6s ease forwards}
+@keyframes flash{40%{opacity:.85}100%{opacity:0}}
+#gate .hint{font-size:17px;color:var(--soft)}
+</style>
+<div id="gate" role="dialog" aria-label="Invitation envelope">
+  <div class="gb">॥ श्री गणेशाय नमः ॥</div>
+  <div class="gt">You are invited</div>
+  <div class="env" id="env">
+    <div class="back"></div>
+    <div class="letter">Mohit &amp; Rupali</div>
+    <div class="pocket"></div>
+    <div class="flap"></div>
+    <div class="sweep"></div>
+    <button class="seal" id="seal" aria-label="Open the invitation">M&amp;R</button>
+  </div>
+  <div class="hint">Tap the seal to open · or press Enter</div>
+</div>
+<div class="flash" id="flash"></div>
+
+<!-- ambient layers -->
+<style>
+#flight{position:absolute;left:0;top:0;width:100%;z-index:3;pointer-events:none;overflow:visible}
+#petals,#glitter{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#petals{z-index:4}#glitter{z-index:1}
+.petal{position:absolute;top:-30px;width:var(--s);height:calc(var(--s)*1.25);border-radius:80% 0 80% 0;background:var(--c);box-shadow:inset -2px -2px 4px rgba(0,0,0,.08);opacity:.85;animation:fall var(--t) linear var(--dl) infinite}
+.petal::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:sway calc(var(--t)/4) ease-in-out infinite alternate}
+@keyframes fall{0%{transform:translate(0,-5vh) rotate(0)}25%{transform:translate(var(--w),25vh) rotate(90deg)}50%{transform:translate(0,55vh) rotate(180deg)}75%{transform:translate(calc(var(--w)*-1),80vh) rotate(270deg)}100%{transform:translate(0,108vh) rotate(360deg)}}
+.tw{position:absolute;width:var(--s);height:var(--s);background:var(--c);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);opacity:0;animation:tw var(--t) ease-in-out var(--dl) infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:.85;transform:scale(1) rotate(45deg)}}
+#glow{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none}
+</style>
+<svg id="flight" aria-hidden="true"></svg>
+<div id="glitter" aria-hidden="true"></div>
+<div id="petals" aria-hidden="true"></div>
+<canvas id="glow" aria-hidden="true"></canvas>
+
+<!-- 5.2 Hero -->
+<style>
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;align-content:center;gap:18px;padding:28px 16px 40px;overflow:hidden;z-index:2}
+.hbg{position:absolute;inset:-12% 0 0;background:linear-gradient(rgba(251,246,238,.55),rgba(251,246,238,.75)),url(img/arch.jpg) center/cover;filter:blur(6px) saturate(1.1);transform:translateY(0);will-change:transform;z-index:-1}
+.card{container-type:inline-size;position:relative;width:min(560px,92vw,calc(88svh*736/1104));aspect-ratio:736/1104;background:url(img/arch3.jpg) center/cover;border-radius:8px;box-shadow:0 30px 70px rgba(28,76,87,.3)}
+.hin{position:absolute;left:22%;right:22%;top:16%;height:64%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3cqw}
+.hin .bl{font:400 max(11px,2.8cqw)/1.3 "Tiro Devanagari Hindi",serif;color:var(--gold)}
+.hin h1{margin:0;font:400 max(24px,8cqw)/1.05 "Great Vibes",cursive;color:var(--deep)}
+.hin h1 b{display:block;font-weight:400;white-space:nowrap}
+.hin h1 span{display:block;font-size:.55em;color:var(--gold);margin:.05em 0}
+.hin .st{font:600 max(11px,2.8cqw)/1.2 "Cormorant Garamond",serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.hin .dt{font:600 max(12px,3cqw)/1.3 "Cormorant Garamond",serif;color:var(--ink);border-top:1px solid var(--gl);border-bottom:1px solid var(--gl);padding:.5cqw 1.5cqw;white-space:nowrap}
+.hin .btn{min-height:40px;padding:0 max(14px,3.6cqw);font-size:max(13px,3cqw)}
+.scrollhint{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--deep);text-decoration:none;font-size:15px}
+.scrollhint svg{animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+</style>
+<header class="hero" id="top">
+  <div class="hbg" id="hbg"></div>
+  <div class="card rv">
+    <div class="hin">
+      <div class="bl">॥ श्री गणेशाय नमः ॥</div>
+      <h1><b>Mohit Pandey</b><span>&amp;</span><b>Rupali Dubey</b></h1>
+      <div class="st">Ring Ceremony</div>
+      <div class="dt">Saturday · 12 December 2026</div>
+      <a class="btn" href="#countdown">Save the Date</a>
+    </div>
+  </div>
+  <a class="scrollhint" href="#couple" aria-label="Scroll down">Scroll
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="ornament"><path d="M0 9h68M112 9h68" stroke="#c39a4f"/><path d="M90 1l8 8-8 8-8-8z" fill="none" stroke="#c39a4f"/><circle cx="90" cy="9" r="2.5" fill="#2f7c8a"/></g></defs></svg>
+
+<!-- 5.3 Couple -->
+<style>
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;align-items:center;max-width:820px;margin:0 auto}
+.pc{background:var(--paper);border:1px solid var(--line);border-radius:999px 999px 18px 18px;padding:18px 18px 26px;text-align:center;box-shadow:0 14px 34px rgba(28,76,87,.1)}
+.pc .ph{aspect-ratio:440/538;border-radius:999px 999px 10px 10px;overflow:hidden;border:3px double var(--gold);margin-bottom:16px}
+.pc img{width:100%;height:100%;object-fit:cover;display:block}
+.pc .lb{color:var(--gold);font-weight:700;letter-spacing:.12em;font-size:14px}
+.pc .nm{font:400 clamp(36px,5vw,46px)/1.1 "Great Vibes",cursive;color:var(--deep);margin:4px 0 6px}
+.pc p{margin:0;font-style:italic;color:var(--soft)}
+.amp{font:400 64px/1 "Great Vibes",cursive;color:var(--gold)}
+@media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}.amp{text-align:center;margin:-8px 0}.pc{max-width:360px;margin:0 auto}}
+</style>
+<section class="band" id="couple">
+  <div class="wrap">
+    <span class="kick rv">Two hearts</span>
+    <h2 class="rv">The Couple</h2>
+    <svg class="orn rv" viewBox="0 0 180 18"><use href="#ornament"/></svg>
+    <div class="pair">
+      <article class="pc rv"><div class="ph"><img src="img/groom.jpg" alt="Mohit Pandey" style="object-position:50% 35%"></div>
+        <div class="lb">The Groom</div><div class="nm">Mohit Pandey</div><p>A New Chapter, A Lifetime of Love 💕</p></article>
+      <div class="amp rv" aria-hidden="true">&amp;</div>
+      <article class="pc rv"><div class="ph"><img src="img/bride.jpg?v=2" alt="Rupali Dubey" style="object-position:50% 30%"></div>
+        <div class="lb">The Bride</div><div class="nm">Rupali Dubey</div><p>Two Hearts, One Beautiful Journey 💍</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5.4 Countdown -->
+<style>
+.cdb{background:linear-gradient(180deg,var(--mist),var(--iv))}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,18px);max-width:640px;margin:0 auto}
+.u{background:var(--paper);border:1px solid var(--line);border-radius:999px 999px 14px 14px;padding:22px 4px 16px;text-align:center}
+.u b{display:block;font:700 clamp(34px,7vw,56px)/1 "Cormorant Garamond",serif;color:var(--teal);font-variant-numeric:tabular-nums}
+.u span{font-size:15px;color:var(--soft)}
+.done{display:none;text-align:center;font:400 clamp(48px,9vw,80px)/1.1 "Great Vibes",cursive;color:var(--teal)}
+.cdnote{text-align:center;color:var(--soft);margin-top:16px}
+</style>
+<section class="band cdb" id="countdown">
+  <div class="wrap">
+    <span class="kick rv">Counting the moments</span>
+    <h2 class="rv">Save the Date</h2>
+    <svg class="orn rv" viewBox="0 0 180 18"><use href="#ornament"/></svg>
+    <div class="clock rv" id="clock" aria-live="off">
+      <div class="u"><b id="cd-d">–</b><span>Days</span></div>
+      <div class="u"><b id="cd-h">–</b><span>Hours</span></div>
+      <div class="u"><b id="cd-m">–</b><span>Minutes</span></div>
+      <div class="u"><b id="cd-s">–</b><span>Seconds</span></div>
+    </div>
+    <div class="done" id="done">Just Engaged</div>
+    <p class="cdnote rv">Saturday, 12 December 2026 · 2:00 PM IST</p>
+  </div>
+</section>
+
+<!-- 5.5 Venue -->
+<style>
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.vc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 16px;text-align:center}
+.vc svg{width:30px;height:30px;color:var(--teal)}
+.vc small{display:block;color:var(--gold);font-weight:700;letter-spacing:.1em;font-size:14px;margin-top:6px}
+.vc b{display:block;font-size:20px;line-height:1.25;margin-top:4px}
+.vc span{display:block;font-size:15px;color:var(--soft)}
+.vbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0}
+.map{display:block;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 16px 40px rgba(28,76,87,.14);text-decoration:none}
+.map svg{display:block;width:100%;height:auto}
+.calnote{text-align:center;color:var(--soft);font-size:15px;min-height:1.4em;margin:-14px 0 18px}
+@media(max-width:760px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.vgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="venue">
+  <div class="wrap">
+    <span class="kick rv">Where &amp; when</span>
+    <h2 class="rv">Venue Details</h2>
+    <svg class="orn rv" viewBox="0 0 180 18"><use href="#ornament"/></svg>
+    <div class="vgrid">
+      <div class="vc rv"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.6"/></svg><small>Date</small><b>12 Dec 2026</b><span>Saturday</span></div>
+      <div class="vc rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><small>Time</small><b>2:00 PM</b><span>IST</span></div>
+      <div class="vc rv"><svg viewBox="0 0 24 24"><path d="M12 22s7-7.6 7-12.5A7 7 0 0 0 5 9.5C5 14.4 12 22 12 22z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><small>Venue</small><b>Genius Resort</b><span>Village Nagra, Balaghat Road, Gondia 441601</span></div>
+      <div class="vc rv"><svg viewBox="0 0 24 24"><path d="M8 3l4 3 4-3 5 4-3 4-2-1v11H8V10l-2 1-3-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><small>Dress code</small><b>Traditional</b><span>Ethnic attire</span></div>
+    </div>
+    <div class="vbtns rv">
+      <button class="btn" id="cal" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M9 14h6" stroke="currentColor" stroke-width="2"/></svg>Add to Calendar</button>
+      <a class="btn ghost" href="https://share.google/1vJ0Y23dyobHG9XzZ" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 20-8-5-8 5z" fill="currentColor"/></svg>Get Directions</a>
+    </div>
+    <p class="calnote" id="calnote" aria-live="polite"></p>
+    <a class="map rv" href="https://share.google/1vJ0Y23dyobHG9XzZ" target="_blank" rel="noopener" aria-label="Open Genius Resort in Google Maps">
+      <svg viewBox="0 0 760 360" role="img" aria-label="Illustrated map showing Genius Resort on Balaghat Road, Gondia">
+        <rect width="760" height="360" fill="#f3f1e7"/>
+        <g fill="#e2ecdf"><rect x="40" y="30" width="170" height="110" rx="14"/><rect x="520" y="210" width="200" height="120" rx="14"/><rect x="250" y="240" width="150" height="90" rx="14"/></g>
+        <path d="M-10 300 C140 260 200 330 330 300 S520 250 770 290" fill="none" stroke="#bfe0e4" stroke-width="16"/>
+        <g fill="none" stroke="#fff" stroke-linecap="round">
+          <path id="road" d="M-20 250 C150 220 300 180 430 160 S650 110 780 70" stroke-width="30"/>
+          <path d="M300 -10 C320 100 360 200 340 380" stroke-width="18"/>
+          <path d="M600 -10 C590 80 560 160 520 380" stroke-width="12"/>
+          <path d="M120 -10 C140 80 150 160 120 380" stroke-width="10"/>
+        </g>
+        <path d="M-20 250 C150 220 300 180 430 160 S650 110 780 70" fill="none" stroke="#e9cf94" stroke-width="2" stroke-dasharray="14 12"/>
+        <text font-family="Cormorant Garamond,serif" font-size="17" font-weight="700" fill="#5b6f74"><textPath href="#road" startOffset="8%">Balaghat Road</textPath></text>
+        <text x="70" y="92" font-family="Cormorant Garamond,serif" font-size="20" font-weight="700" fill="#5b6f74">← Gondia</text>
+        <text x="560" y="276" font-family="Cormorant Garamond,serif" font-size="17" fill="#5b6f74">Village Nagra</text>
+        <g fill="#8fbf9a"><circle cx="230" cy="110" r="12"/><circle cx="250" cy="122" r="9"/><circle cx="480" cy="250" r="13"/><circle cx="500" cy="236" r="9"/><circle cx="690" cy="150" r="11"/><circle cx="60" cy="300" r="12"/></g>
+        <ellipse cx="470" cy="160" rx="22" ry="7" fill="rgba(28,76,87,.2)"/>
+        <path d="M470 158 C470 158 438 122 438 100 A32 32 0 0 1 502 100 C502 122 470 158 470 158z" fill="#2f7c8a" stroke="#1c4c57" stroke-width="2"/>
+        <circle cx="470" cy="100" r="11" fill="#e9cf94"/>
+        <rect x="500" y="40" width="200" height="66" rx="12" fill="#fffdf8" stroke="#c39a4f"/>
+        <text x="600" y="70" text-anchor="middle" font-family="Great Vibes,cursive" font-size="30" fill="#1c4c57">Genius Resort</text>
+        <text x="600" y="94" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="15" fill="#5b6f74">Tap to open in Maps</text>
+        <g transform="translate(710 320)"><circle r="20" fill="#fffdf8" stroke="#c39a4f"/><path d="M0-14l5 14-5-3-5 3z" fill="#2f7c8a"/><text y="-24" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="13" fill="#5b6f74">N</text></g>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<!-- 5.6 Events -->
+<style>
+.evb{background:linear-gradient(180deg,var(--iv),var(--mist))}
+.tl{list-style:none;margin:0 auto;padding:0;max-width:680px;position:relative}
+.tl::before{content:"";position:absolute;left:27px;top:10px;bottom:10px;border-left:2px dotted var(--gold)}
+.ev{position:relative;padding-left:78px;margin-bottom:22px}
+.ev .no{position:absolute;left:0;top:14px;width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 24px/1 "Cormorant Garamond",serif;border:3px solid var(--paper);box-shadow:0 0 0 2px var(--gold)}
+.ev .box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.ev h3{margin:0 0 8px;font:400 38px/1.1 "Great Vibes",cursive;color:var(--deep)}
+.ev dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 12px}
+.ev dt{color:var(--gold);font-weight:700}.ev dd{margin:0}
+.ev a{color:var(--teal);font-weight:700}
+</style>
+<section class="band evb" id="events">
+  <div class="wrap">
+    <span class="kick rv">The celebration</span>
+    <h2 class="rv">Events</h2>
+    <svg class="orn rv" viewBox="0 0 180 18"><use href="#ornament"/></svg>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<!-- 5.7 Album -->
+<style>
+.album{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),300px));justify-content:center;gap:20px}
+.ph2{display:block;padding:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px 999px 16px 16px;cursor:zoom-in;box-shadow:0 14px 30px rgba(28,76,87,.12);width:100%}
+.ph2 img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 10px 10px;border:3px double var(--gold)}
+#lb{position:fixed;inset:0;z-index:48;background:rgba(18,46,52,.92);display:none;align-items:center;justify-content:center;touch-action:pan-y}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:82vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid var(--gl);background:rgba(255,253,248,.12);color:#fff;font-size:24px;cursor:pointer}
+#lb .x{top:16px;right:16px}#lb .pv{left:14px;top:50%;margin-top:-24px}#lb .nx{right:14px;top:50%;margin-top:-24px}
+#lb .ct{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:var(--gl);font-size:17px}
+</style>
+<section class="band" id="album">
+  <div class="wrap">
+    <span class="kick rv">Moments</span>
+    <h2 class="rv">Photo Album</h2>
+    <svg class="orn rv" viewBox="0 0 180 18"><use href="#ornament"/></svg>
+    <div class="album" id="alb"></div>
+  </div>
+</section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbi" alt="">
+  <button class="pv" id="lbp" aria-label="Previous photo">‹</button>
+  <button class="nx" id="lbn" aria-label="Next photo">›</button>
+  <button class="x" id="lbx" aria-label="Close">✕</button>
+  <div class="ct" id="lbc"></div>
+</div>
+
+<!-- 5.8 Footer -->
+<style>
+.foot{background:linear-gradient(180deg,var(--mist),#f4ecdf);text-align:center;padding-bottom:60px}
+.fcard{container-type:inline-size;position:relative;width:min(480px,92vw);aspect-ratio:736/1104;margin:0 auto;background:url(img/arch3.jpg) center/cover;border-radius:8px;box-shadow:0 26px 60px rgba(28,76,87,.25)}
+.fin{position:absolute;left:22%;right:22%;top:16%;height:64%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqw}
+.fin .n{font:400 max(26px,8cqw)/1.05 "Great Vibes",cursive;color:var(--deep)}
+.fin .d{font:600 max(12px,3.2cqw)/1.3 "Cormorant Garamond",serif}
+.fin .v{font:500 max(12px,3cqw)/1.3 "Cormorant Garamond",serif;color:var(--soft)}
+.fin .m{font:italic 500 max(12px,3.3cqw)/1.4 "Cormorant Garamond",serif;color:var(--ink);text-wrap:balance}
+.fam{font:400 clamp(32px,5vw,42px)/1.2 "Great Vibes",cursive;color:var(--teal);margin:34px 0 18px}
+.fbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.wa{background:#1f9d55;border-color:#1f9d55}
+.num{display:block;margin-top:12px;color:var(--soft);font-size:16px}
+.lan{position:fixed;bottom:-90px;z-index:46;width:40px;height:56px;pointer-events:none;border-radius:40% 40% 30% 30%;background:radial-gradient(circle at 50% 70%,#fff2b8,#ffb347 40%,#e2702a 85%);box-shadow:0 0 30px 10px rgba(255,180,80,.55);animation:rise 9s ease-in forwards}
+.lan::after{content:"";position:absolute;left:12px;right:12px;bottom:-6px;height:6px;border-radius:2px;background:#8a4a1e}
+@keyframes rise{0%{transform:translate(0,0) rotate(-3deg);opacity:0}10%{opacity:1}50%{transform:translate(var(--w),-60vh) rotate(4deg)}90%{opacity:1}100%{transform:translate(calc(var(--w)*-0.5),-120vh) rotate(-3deg);opacity:0}}
+</style>
+<footer class="band foot" id="rsvp">
+  <div class="fcard rv">
+    <div class="fin">
+      <div class="n">Mohit &amp; Rupali</div>
+      <div class="d">Saturday · 12 December 2026</div>
+      <div class="v">Genius Resort, Village Nagra, Gondia</div>
+      <div class="m">“Your Presence, Love &amp; Blessings Will Make Our Special Day Even More Memorable. ❤️”</div>
+    </div>
+  </div>
+  <p class="fam rv">With love, the Pandey &amp; Dubey families</p>
+  <div class="fbtns rv">
+    <a class="btn wa" href="https://wa.me/917350544639?text=Hi%2C%20I%20will%20attend%20the%20ring%20ceremony%20of%20Rupali%20Dubey%20and%20Mohit%20Pandey." target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>RSVP on WhatsApp</a>
+    <button class="btn ghost" id="lantern" type="button">🏮 Release a Wish Lantern</button>
+  </div>
+  <span class="num">RSVP: +91 73505 44639</span>
+</footer>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const FNS=[{name:'Ring Ceremony',date:'12 Dec 2026',day:'Saturday',time:'2:00 PM',venue:'',dress:'',start:'20261212T083000Z'}];
+const MAIN={venue:'Genius Resort, Village Nagra, Balaghat Road, Gondia 441601',dress:'Traditional',map:'https://share.google/1vJ0Y23dyobHG9XzZ'};
+const PHOTOS=[{src:'img/photo1.jpg',pos:'55% 30%',alt:'Mohit and Rupali'}];
+
+/* events */
+$('tl').innerHTML=FNS.map((f,i)=>`<li class="ev rv"><div class="no">${i+1}</div><div class="box"><h3>${f.name}</h3><dl>
+<dt>Date</dt><dd>${f.date}, ${f.day}</dd><dt>Time</dt><dd style="white-space:nowrap">${f.time} IST</dd>
+<dt>Venue</dt><dd>${f.venue||MAIN.venue}</dd><dt>Dress code</dt><dd>${f.dress||MAIN.dress}</dd></dl>
+<a href="${MAIN.map}" target="_blank" rel="noopener">Get directions →</a></div></li>`).join('');
+
+/* album + lightbox */
+$('alb').innerHTML=PHOTOS.map((p,i)=>`<button class="ph2 rv" data-i="${i}" aria-label="Open photo ${i+1}"><img src="${p.src}" alt="${p.alt}" style="object-position:${p.pos}" loading="lazy"></button>`).join('');
+let cur=0;
+const show=i=>{cur=(i+PHOTOS.length)%PHOTOS.length;$('lbi').src=PHOTOS[cur].src;$('lbi').alt=PHOTOS[cur].alt;$('lbc').textContent=`${cur+1} / ${PHOTOS.length}`};
+const openLb=i=>{show(i);$('lb').classList.add('on');$('lbx').focus()};
+const closeLb=()=>$('lb').classList.remove('on');
+const one=PHOTOS.length<2;$('lbp').hidden=one;$('lbn').hidden=one;
+$('alb').addEventListener('click',e=>{const b=e.target.closest('.ph2');if(b)openLb(+b.dataset.i)});
+$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);$('lbx').onclick=closeLb;
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+let sx=null;
+$('lb').addEventListener('pointerdown',e=>{sx=e.clientX});
+$('lb').addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>50)show(cur+(e.clientX<sx?1:-1));sx=null});
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+
+/* countdown: fixed IST +05:30 */
+const TARGET=Date.parse('2026-12-12T14:00:00+05:30');
+const pad=n=>String(n).padStart(2,'0');
+let cdTimer;
+const tick=()=>{const ms=TARGET-Date.now();
+  if(ms<=0){$('clock').style.display='none';$('done').style.display='block';clearInterval(cdTimer);return}
+  const s=Math.floor(ms/1000);$('cd-d').textContent=Math.floor(s/86400);$('cd-h').textContent=pad(Math.floor(s%86400/3600));$('cd-m').textContent=pad(Math.floor(s%3600/60));$('cd-s').textContent=pad(s%60)};
+tick();cdTimer=setInterval(tick,1000);
+
+/* calendar (.ics) */
+const ics=()=>['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Mohit and Rupali//Invite//EN','CALSCALE:GREGORIAN',
+ ...FNS.flatMap((f,i)=>['BEGIN:VEVENT',`UID:mohit-rupali-${i}@invite`,'DTSTAMP:20261207T000000Z',`DTSTART:${f.start}`,
+ `SUMMARY:${f.name} – Mohit & Rupali`,`LOCATION:${(f.venue||MAIN.venue).replace(/,/g,'\\,')}`,
+ `DESCRIPTION:Dress code: ${f.dress||MAIN.dress}. Directions: ${MAIN.map}`,'END:VEVENT']),'END:VCALENDAR'].join('\r\n');
+const gcal=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('Ring Ceremony – Mohit & Rupali')}&dates=20261212T083000Z/20261212T083000Z&location=${encodeURIComponent(MAIN.venue)}&details=${encodeURIComponent('Dress code: Traditional. Directions: '+MAIN.map)}`;
+let dl=null;
+try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{dl=d}).catch(()=>{})}catch(e){}
+$('cal').addEventListener('click',async()=>{
+  if(dl){try{await dl.save({filename:'Mohit-Rupali-Ring-Ceremony.ics',data:new Blob([ics()],{type:'text/calendar'})});$('calnote').textContent='Calendar file saved — open it to add the event.';return}catch(e){}}
+  $('calnote').innerHTML=`Couldn't save the file here — <a href="${gcal}" target="_blank" rel="noopener">add it to Google Calendar instead</a>.`;
+});
+
+/* lanterns */
+$('lantern').addEventListener('click',()=>{for(let i=0;i<3;i++){const l=document.createElement('div');l.className='lan';
+  l.style.left=(20+i*28+Math.random()*8)+'vw';l.style.setProperty('--w',(Math.random()*60-30)+'px');l.style.animationDelay=(i*.6)+'s';
+  if(RM){l.style.animation='none';l.style.bottom='30vh';setTimeout(()=>l.remove(),2500)}else setTimeout(()=>l.remove(),11000);
+  document.body.appendChild(l)}});
+
+/* scroll reveal */
+const rvs=[...document.querySelectorAll('.rv')];
+rvs.forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.setProperty('--d',(Math.min(sib.indexOf(el),6)*0.12)+'s')});
+let io=null;
+const startReveal=()=>{if(RM||!('IntersectionObserver' in window)){rvs.forEach(r=>r.classList.add('in'));return}
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(r=>io.observe(r))};
+
+/* parallax */
+const hbg=$('hbg');
+const para=()=>{if(!RM)hbg.style.transform=`translateY(${scrollY*0.65}px)`};
+
+/* petals + glitter */
+const startAmbient=()=>{if(RM)return;
+  const n=innerWidth<640?10:18,cols=['#ffffff','#9fd0d8','#5aa5b3','#f3e6c4'];
+  $('petals').innerHTML=Array.from({length:n},()=>`<i class="petal" style="left:${Math.random()*100}%;--s:${10+Math.random()*9}px;--c:${cols[Math.floor(Math.random()*4)]};--t:${13+Math.random()*10}s;--dl:${-Math.random()*20}s;--w:${30+Math.random()*50}px"></i>`).join('');
+  const g=26+Math.floor(Math.random()*10);
+  $('glitter').innerHTML=Array.from({length:g},()=>`<i class="tw" style="left:${Math.random()*100}%;top:${Math.random()*100}%;--s:${6+Math.random()*8}px;--c:${Math.random()<.6?'#d9b56a':'#ffffff'};--t:${2.5+Math.random()*4}s;--dl:${-Math.random()*6}s"></i>`).join('')};
+
+/* candle-glow cursor */
+const cv=$('glow'),cx=cv.getContext('2d');let dpr=1,pts=[],rip=[],awake=false;
+const sizeCv=()=>{dpr=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
+const frame=()=>{const now=performance.now();cx.clearRect(0,0,innerWidth,innerHeight);
+  pts=pts.filter(p=>now-p.t<420);rip=rip.filter(r=>now-r.t<800);
+  pts.forEach((p,i)=>{const a=1-(now-p.t)/420,head=i===pts.length-1,r=(head?46:22)*(0.88+Math.random()*0.2)*(0.5+a*0.5);
+    const g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,r);g.addColorStop(0,`rgba(255,226,160,${0.5*a})`);g.addColorStop(.45,`rgba(240,180,90,${0.22*a})`);g.addColorStop(1,'rgba(240,170,80,0)');
+    cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,r,0,7);cx.fill()});
+  rip.forEach(r=>{const k=(now-r.t)/800;cx.strokeStyle=`rgba(225,170,90,${0.55*(1-k)})`;cx.lineWidth=2;cx.beginPath();cx.arc(r.x,r.y,8+k*46,0,7);cx.stroke();
+    const g=cx.createRadialGradient(r.x,r.y,0,r.x,r.y,30);g.addColorStop(0,`rgba(255,220,150,${0.35*(1-k)})`);g.addColorStop(1,'rgba(255,220,150,0)');cx.fillStyle=g;cx.beginPath();cx.arc(r.x,r.y,30,0,7);cx.fill()});
+  if(pts.length||rip.length)requestAnimationFrame(frame);else{awake=false;cx.clearRect(0,0,innerWidth,innerHeight)}};
+const wake=()=>{if(!awake){awake=true;requestAnimationFrame(frame)}};
+const startGlow=()=>{if(RM)return;sizeCv();addEventListener('resize',sizeCv);
+  addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;pts.push({x:e.clientX,y:e.clientY,t:performance.now()});if(pts.length>16)pts.shift();wake()},{passive:true});
+  addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;rip.push({x:e.clientX,y:e.clientY,t:performance.now()});wake()},{passive:true})};
+
+/* paper-plane flight path */
+const NS='http://www.w3.org/2000/svg',fl=$('flight');let table=[],plane,trailClip,baseClip,pathEl;
+const buildFlight=()=>{const W=document.documentElement.clientWidth,H=document.body.offsetHeight;
+  fl.setAttribute('height',H);fl.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const n=Math.max(3,Math.round(H/850)),dy=H/n;let d=`M${W*.5} 0`,px=W*.5,py=0;
+  for(let i=1;i<=n;i++){const x=W*(i%2?.9:.1),y=Math.min(i*dy,H-2);d+=` C${px} ${py+dy*.55} ${x} ${y-dy*.55} ${x} ${y}`;px=x;py=y}
+  fl.innerHTML=`<defs><clipPath id="cpA"><rect id="cA" x="-50" y="0" width="${W+100}" height="0"/></clipPath><clipPath id="cpB"><rect id="cB" x="-50" y="0" width="${W+100}" height="${H}"/></clipPath></defs>
+  <path id="fp" d="${d}" fill="none" stroke="#2f7c8a" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0.01 15" opacity=".4" clip-path="url(#cpB)"/>
+  <path d="${d}" fill="none" stroke="#2f7c8a" stroke-width="2" stroke-dasharray="12 9" opacity=".5" clip-path="url(#cpA)"/>
+  <g id="pl" opacity=".6"><g transform="translate(-54 4)"><path d="M0 4C-7-2-7-8-3-8C-1-8 0-7 0-5C0-7 1-8 3-8C7-8 7-2 0 4Z" fill="#d97c8e"/></g>
+   <path d="M-40 4 L-60 4" stroke="#c39a4f" stroke-width="1.2" stroke-dasharray="2 3"/>
+   <path d="M34 0 L-32 -21 L-17 0 L-32 23 Z" fill="#fffdf8" stroke="#1c4c57" stroke-width="1.6" stroke-linejoin="round"/>
+   <path d="M34 0 L-17 0 L-24 15 Z" fill="#2f7c8a"/><path d="M34 0 L-17 0" stroke="#c39a4f" stroke-width="1.2"/></g>`;
+  pathEl=$('fp');plane=$('pl');trailClip=$('cA');baseClip=$('cB');
+  const L=pathEl.getTotalLength();table=[];for(let i=0;i<=500;i++){const l=L*i/500,p=pathEl.getPointAtLength(l);table.push({l,x:p.x,y:p.y})}
+  flyTo()};
+const flyTo=()=>{if(!table.length)return;const ty=scrollY+innerHeight*.42;let lo=0,hi=table.length-1;
+  while(hi-lo>1){const m=(lo+hi)>>1;if(table[m].y<ty)lo=m;else hi=m}
+  const a=table[lo],b=table[hi],k=b.y===a.y?0:Math.min(1,Math.max(0,(ty-a.y)/(b.y-a.y)));
+  const l=a.l+(b.l-a.l)*k,p=pathEl.getPointAtLength(l),q=pathEl.getPointAtLength(l+2);
+  const ang=Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI;
+  plane.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${ang})`);
+  trailClip.setAttribute('height',Math.max(0,p.y));baseClip.setAttribute('y',p.y);baseClip.setAttribute('height',Math.max(0,table[table.length-1].y-p.y+10))};
+let fr=0;const onScroll=()=>{if(fr)return;fr=requestAnimationFrame(()=>{fr=0;flyTo();para()})};
+addEventListener('scroll',onScroll,{passive:true});
+let lastH=0;const ro=new ResizeObserver(()=>{const h=document.body.offsetHeight+'x'+document.documentElement.clientWidth;if(h!==lastH){lastH=h;buildFlight()}});
+ro.observe(document.body);
+
+/* opening reveal */
+let opened=false;
+const reveal=()=>{if(opened)return;opened=true;const gate=$('gate'),env=$('env');
+  const finish=()=>{gate.remove();document.body.classList.remove('locked');startReveal();startAmbient();startGlow();buildFlight();$('top').focus&&document.querySelector('.hin .btn').focus({preventScroll:true})};
+  if(RM){gate.classList.add('out');setTimeout(finish,300);return}
+  env.classList.add('open');
+  setTimeout(()=>{for(let i=0;i<42;i++){const s=document.createElement('i');s.className='spark';const a=Math.random()*Math.PI*2,r=90+Math.random()*190;
+    s.style.setProperty('--x',Math.cos(a)*r+'px');s.style.setProperty('--y',Math.sin(a)*r+'px');s.style.animationDelay=Math.random()*.15+'s';
+    if(Math.random()<.4)s.style.background='#9fd0d8';env.appendChild(s)}},450);
+  setTimeout(()=>$('flash').classList.add('go'),1250);
+  setTimeout(()=>gate.classList.add('out'),1450);
+  setTimeout(finish,1950)};
+$('seal').addEventListener('click',e=>{e.stopPropagation();reveal()});
+$('env').addEventListener('click',reveal);
+document.addEventListener('keydown',e=>{if(!opened&&(e.key==='Enter'||e.key===' ')){e.preventDefault();reveal()}});
+$('seal').focus({preventScroll:true});
+}
+</script>
+</body>
+</html>
